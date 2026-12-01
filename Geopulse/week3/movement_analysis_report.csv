@@ -1,0 +1,7 @@
+Metric,Value
+Input rows,100000.0
+Analysed rows,100000.0
+Unique devices,1000.0
+Unique sessions,1000.0
+Anomalous rows,0.0
+Estimated displacement km,41547.841
