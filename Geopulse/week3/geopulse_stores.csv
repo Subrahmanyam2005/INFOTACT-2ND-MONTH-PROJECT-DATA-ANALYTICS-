@@ -1,0 +1,21 @@
+Store,Name,Category,Area,Address,Latitude,Longitude,Unique devices,Matched pings,Avg distance (m),Peak hour,Overlap rate %,Overlap level,Nearby stores,Catchment area overlap %
+S001,Zone A Health & Beauty,Health & Beauty,Zone A,"Zone A, Guwahati, Assam (simulated)",26.129932,91.733468,41,2324,220.0,18:00,51.2,Medium,0,0.0
+S002,Zone A Health & Beauty 2,Health & Beauty,Zone A,"Zone A, Guwahati, Assam (simulated)",26.149125,91.748697,80,3140,248.0,18:00,96.2,High,2,20.5
+S003,Zone A Fashion,Fashion,Zone A,"Zone A, Guwahati, Assam (simulated)",26.138421,91.727567,62,2719,222.0,17:00,46.8,Low,0,0.0
+S004,Zone A Electronics,Electronics,Zone A,"Zone A, Guwahati, Assam (simulated)",26.152736,91.754183,154,5670,267.0,18:00,99.4,High,2,69.8
+S005,Zone B Fashion,Fashion,Zone B,"Zone B, Guwahati, Assam (simulated)",26.156433,91.754459,137,5274,269.0,18:00,100.0,High,3,53.0
+S006,Zone B Food & Beverage,Food & Beverage,Zone B,"Zone B, Guwahati, Assam (simulated)",26.1876,91.767232,40,2031,215.0,18:00,57.5,Medium,0,0.0
+S007,Zone B Health & Beauty,Health & Beauty,Zone B,"Zone B, Guwahati, Assam (simulated)",26.169079,91.752205,128,6195,214.0,18:00,50.0,Medium,1,0.0
+S008,Zone B Home & Furniture,Home & Furniture,Zone B,"Zone B, Guwahati, Assam (simulated)",26.163078,91.759632,121,6465,214.0,18:00,55.4,Medium,2,4.0
+S009,Zone C Home & Furniture,Home & Furniture,Zone C,"Zone C, Guwahati, Assam (simulated)",26.121087,91.699306,103,4715,213.0,18:00,50.5,Medium,0,0.0
+S010,Zone C Food & Beverage,Food & Beverage,Zone C,"Zone C, Guwahati, Assam (simulated)",26.108516,91.704506,87,3751,217.0,18:00,69.0,Medium,1,10.0
+S011,Zone C Grocery,Grocery,Zone C,"Zone C, Guwahati, Assam (simulated)",26.096927,91.697176,29,815,252.0,18:00,72.4,Medium,1,9.2
+S012,Zone C Home & Furniture 2,Home & Furniture,Zone C,"Zone C, Guwahati, Assam (simulated)",26.104212,91.698095,87,3624,219.0,18:00,71.3,Medium,2,20.8
+S013,Zone D Health & Beauty,Health & Beauty,Zone D,"Zone D, Guwahati, Assam (simulated)",26.190228,91.714583,130,6364,214.0,18:00,50.0,Medium,0,0.0
+S014,Zone D Health & Beauty 2,Health & Beauty,Zone D,"Zone D, Guwahati, Assam (simulated)",26.186652,91.703473,98,3176,234.0,18:00,86.7,High,1,23.2
+S015,Zone D Food & Beverage,Food & Beverage,Zone D,"Zone D, Guwahati, Assam (simulated)",26.177995,91.700093,30,1460,222.0,18:00,73.3,Medium,0,0.0
+S016,Zone D Fashion,Fashion,Zone D,"Zone D, Guwahati, Assam (simulated)",26.192473,91.702797,87,2711,247.0,18:00,95.4,High,1,23.5
+S017,Zone E Food & Beverage,Food & Beverage,Zone E,"Zone E, Guwahati, Assam (simulated)",26.102882,91.748024,51,1685,227.0,18:00,84.3,High,1,8.5
+S018,Zone E Electronics,Electronics,Zone E,"Zone E, Guwahati, Assam (simulated)",26.097993,91.757881,78,3287,214.0,18:00,53.8,Medium,0,0.0
+S019,Zone E Food & Beverage 2,Food & Beverage,Zone E,"Zone E, Guwahati, Assam (simulated)",26.09548,91.748127,50,2605,216.0,17:00,70.0,Medium,1,8.8
+S020,Zone E Food & Beverage 3,Food & Beverage,Zone E,"Zone E, Guwahati, Assam (simulated)",26.092432,91.767186,117,5175,212.0,18:00,52.1,Medium,0,0.0
