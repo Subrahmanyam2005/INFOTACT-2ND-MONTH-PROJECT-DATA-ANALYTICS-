@@ -1,0 +1,1 @@
+PingID,DeviceID,SessionID,Latitude,Longitude,Timestamp,AccuracyMeters,SpeedKmh,HeadingDegrees,AltitudeMeters,DeviceType,MovementMode,LocationType,EventDate,HourOfDay,DayOfWeek,IsWeekend,DataSource,Missing_Required_Values,Duplicate_PingID,Invalid_Latitude,Invalid_Longitude,Outside_Project_Area,Invalid_Timestamp,Invalid_Speed,Poor_GPS_Accuracy,Total_Issues

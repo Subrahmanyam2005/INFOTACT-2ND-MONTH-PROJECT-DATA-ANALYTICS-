@@ -1,0 +1,10 @@
+Metric,Value
+Total GPS Records,100000
+Valid Records,100000
+Records With Issues,0
+Duplicate Ping IDs,0
+Invalid Timestamps,0
+Invalid Coordinates,0
+Outside Project Area,0
+Invalid Speeds,0
+Poor GPS Accuracy,0
